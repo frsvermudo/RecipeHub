@@ -33,4 +33,4 @@ This program allows the user to input, edit, and view recipes that they wish to 
 - *3. Bake at 345°*
 
 > For Additional In-Depth Information!!
-> [project_proposal](/project_proposal.md)
+> [project_proposal](./docs/project_proposal.md)
