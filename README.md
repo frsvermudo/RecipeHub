@@ -28,7 +28,7 @@ This program allows the user to input, edit, and view recipes that they wish to 
 - *-Eggs (2 yolks)*
 - *-Milk (1 cup)*
 - *Instructions:*
-- 1. Mix ingredients*
+- *1. Mix ingredients*
 - *2. Put in a bake-safe container*
 - *3. Bake at 345°*
 
