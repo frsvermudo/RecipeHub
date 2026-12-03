@@ -1,8 +1,7 @@
-# Project_Template_ComputerScience2
+### RecipeHub
 
-# 📊 Data Insights Dashboard Project
-
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+# Description
+This program allows the user to input, edit, and view recipes that they wish to store. There is no limit to the amount of ingredients and instructions that the user can input.
 
 ## 📂 Repository Structure
 - `/data` → Contains sample JSON datasets you can choose from.
