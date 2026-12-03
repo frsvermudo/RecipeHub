@@ -1,11 +1,11 @@
-# 📌 Project Proposal
+# Project Proposal
 
-## 📝 Project Title  
+## Project Title  
 RecipeHub 
 
 ---
 
-## 👥 Team Members
+## Team Members
 1. Vermudo, Faith Reginald Sanin
 2. Balicano, Marcia Carmelle Sipalay
 3. Baroga, Eula Ryz Beato
@@ -14,24 +14,24 @@ RecipeHub
 
 ---
 
-## 📑 Brief Description
+## Brief Description
 RecipeHub is a Python-based application that lets users save, organize, search, and manage their personal recipes. Users can store recipe ingredients, measurements, difficulty ratings, and cooking instructions in one place.
 
 ---
 
-## 🔍 Problem Statement
+## Problem Statement
 People tend to forget to write their own recipes, they forget to store it in a secured place, and there are times when that secured place lacks organization or space. Our idea is made to solve this problem.  
 
 ---
 
-## 🗣 Target Users / Beneficiaries
+## Target Users / Beneficiaries
 - People who enjoy cooking and want to keep their personal recipes organized
 - Home cooks who want to store their own recipes digitally
 - Individuals who often forget recipes or have difficulty finding their handwritten or previously saved recipes
 
 ---
 
-## 🎯 Project Objectives  
+## Project Objectives  
 Write at least **2–3 clear objectives** your project aims to achieve. Example:  
 - Objective 1: To provide users with an organized digital storage for personal recipes.
 - Objective 2: To allow users to easily access, search, update, and manage their saved recipes.  
@@ -39,7 +39,7 @@ Write at least **2–3 clear objectives** your project aims to achieve. Example:
 
 ---
 
-## ⚙️ Planned Features  
+## Planned Features  
 - Feature 1: Add Recipe: Save a recipe with its ingredients, measurements, difficulty, and instructions.
 - Feature 2: View Recipes: Display all saved recipes. 
 - Feature 3: Search Recipe: Find recipes by name. 
@@ -50,7 +50,7 @@ Write at least **2–3 clear objectives** your project aims to achieve. Example:
 
 ---
 
-## 📊 **Data Requirements**
+## **Data Requirements**
 
 **Data to Be Collected:**
 - Rating of Difficulty - ONLY within the values of 1 to 5.
@@ -75,9 +75,7 @@ Instructions:
 2. Second step
 3. Third step (and so on..)
 
----
-
-## ⌨️ Planned Inputs and Outputs  
+## Planned Inputs and Outputs  
 
 - **Inputs**  
   - What kind of data will the user provide (if any)?  
@@ -91,7 +89,7 @@ Instructions:
 
 ---
 
-## 🧠 Logic Plan  
+## Logic Plan  
 Describe your program’s logic:  
 
 ### Pseudocode
