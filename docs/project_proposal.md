@@ -32,7 +32,6 @@ People tend to forget to write their own recipes, they forget to store it in a s
 ---
 
 ## Project Objectives  
-Write at least **2–3 clear objectives** your project aims to achieve. Example:  
 - Objective 1: To provide users with an organized digital storage for personal recipes.
 - Objective 2: To allow users to easily access, search, update, and manage their saved recipes.  
 - Objective 3: To help users keep their personal recipes complete, organized, and easily accessible whenever needed.
@@ -176,11 +175,80 @@ PRINT "Thank you for using RecipeHub"
 
 ### Flowchart  
 Attach or draw a flowchart showing how the program will work.  
+```mermaid
+flowchart TD
+    Start(["Start"]) --> Load["LOAD saved recipes from JSON file"]
+    Load --> Menu[/"PRINT RECIPEHUB & Menu Options 1-8"/]
+    Menu --> InputChoice[/"INPUT Choice"/]
+    InputChoice --> Loop{"Choice != 8?"}
+
+    Loop -- False --> ExitMsg[/"PRINT Thank you for using RecipeHub"/]
+    ExitMsg --> End(["End"])
+
+    Loop -- True --> C1{"Choice == 1?"}
+
+    C1 -- True --> In1[/"INPUT Recipe Name & Difficulty Rating"/]
+    In1 --> ValidRating{"Rating < 1 OR Rating > 5?"}
+    ValidRating -- True --> ErrRating[/"PRINT Invalid Difficulty Rating"/]
+    ValidRating -- False --> In1Details[/"INPUT Ingredients & Instructions"/]
+    In1Details --> Save1["SAVE recipe to JSON file"]
+    Save1 --> PrintAdded[/"PRINT Recipe Added Successfully"/]
+    ErrRating --> NextPrompt
+    PrintAdded --> NextPrompt
+
+    C1 -- False --> C2{"Choice == 2?"}
+    C2 -- True --> ViewAll[/"DISPLAY all saved recipes"/]
+    ViewAll --> NextPrompt
+
+    C2 -- False --> C3{"Choice == 3?"}
+    C3 -- True --> In3[/"INPUT Recipe Name"/]
+    In3 --> Search3["SEARCH for matching recipe"]
+    Search3 --> Found3{"Recipe Found?"}
+    Found3 -- True --> Disp3[/"DISPLAY matching recipe"/]
+    Found3 -- False --> NextPrompt
+    Disp3 --> NextPrompt
+
+    C3 -- False --> C4{"Choice == 4?"}
+    C4 -- True --> In4[/"INPUT Recipe Name"/]
+    In4 --> Search4["SEARCH for recipe"]
+    Search4 --> Found4{"Recipe Found?"}
+    Found4 -- True --> UpdIn4[/"INPUT Updated Recipe Details"/]
+    UpdIn4 --> Save4["SAVE changes to JSON file"]
+    Save4 --> PrintUpd[/"PRINT Recipe Updated"/]
+    Found4 -- False --> NotFound4[/"PRINT Recipe Not Found"/]
+    PrintUpd --> NextPrompt
+    NotFound4 --> NextPrompt
+
+    C4 -- False --> C5{"Choice == 5?"}
+    C5 -- True --> In5[/"INPUT Recipe Name"/]
+    In5 --> Search5["SEARCH for recipe"]
+    Search5 --> Found5{"Recipe Found?"}
+    Found5 -- True --> Del5["DELETE recipe & UPDATE JSON file"]
+    Del5 --> PrintDel[/"PRINT Recipe Deleted"/]
+    Found5 -- False --> NotFound5[/"PRINT Recipe Not Found"/]
+    PrintDel --> NextPrompt
+    NotFound5 --> NextPrompt
+
+    C5 -- False --> C6{"Choice == 6?"}
+    C6 -- True --> In6[/"INPUT Difficulty Rating"/]
+    In6 --> Disp6[/"DISPLAY recipes with matching difficulty"/]
+    Disp6 --> NextPrompt
+
+    C6 -- False --> C7{"Choice == 7?"}
+    C7 -- True --> Calc7["CALCULATE total & count per difficulty"]
+    Calc7 --> Disp7[/"DISPLAY statistics"/]
+    Disp7 --> NextPrompt
+
+    C7 -- False --> InvalidChoice[/"PRINT Invalid Choice"/]
+    InvalidChoice --> NextPrompt
+
+    NextPrompt[/"PRINT Enter another choice or 8 to exit"/] --> NextInput[/"INPUT Choice"/]
+    NextInput --> Loop
+```
 
 ---
 
-## 📂 GitHub Repository Link  
-Paste your GitHub repository link here:  
-`(https://github.com/username/project-proposal](https://github.com/frsvermudo/RecipeHub.git)`  
+## 📂 GitHub Repository Link
+`(https://github.com/frsvermudo/RecipeHub.git)`  
 
 ---
