@@ -88,8 +88,7 @@ Instructions:
 
 ---
 
-## Logic Plan  
-Describe your program’s logic:  
+## Logic Plan 
 
 ### Pseudocode
 ```text
